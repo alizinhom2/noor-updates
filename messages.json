@@ -1,11 +1,12 @@
 [
   {
-    "id": "m1796409490044",
+    "id": "m1796409565095",
     "title": "تحديث",
-    "body": "",
+    "body": "تحديث جديد",
     "date": "2026-12-04",
     "image": "",
-    "url": "https://github.com/alizinhom2/noor-updates/releases/download/v18/Noor.apk"
+    "url": "https://github.com/alizinhom2/noor-updates/releases/download/v18/Noor.apk",
+    "urgent": true
   },
   {
     "kind": "message",
