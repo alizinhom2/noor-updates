@@ -7,5 +7,12 @@
     "video": "https://noor-intro.noorpush-alizeinhom.workers.dev/2-noor-intro-16x9.mp4",
     "urgent": true,
     "id": "m1796729422000"
+  },
+  {
+    "kind": "message",
+    "title": "تحديث جديد متوفر",
+    "body": "تم تغيير الاصوات والتنبيهات والأشكال وإضافة مميزات جديدة",
+    "date": "2026-12-17",
+    "id": "m1797529504783"
   }
 ]
